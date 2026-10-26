@@ -89,6 +89,9 @@ lbl_status_accepted:
 lbl_status_review:
   en: "Under Review"
   zh: "在审"
+lbl_status_revision:
+  en: "Revise &amp; Resubmit"
+  zh: "大修中"
 lbl_status_preprint:
   en: "Preprint"
   zh: "预印本"
