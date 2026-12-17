@@ -478,63 +478,86 @@ parts:
         status: "wip"
 
   # -------------------------------------------------------------- PART III ---
-  # Current focus. No paper out yet, so this part only carries "working" items.
   - id: part-vwm
     numeral: "III"
     accent: "violet"
     title:
-      en: "Current Focus: Memory in Video World Models"
-      zh: "当前重心：视频世界模型中的记忆机制"
+      en: "Geographically Consistent World Models"
+      zh: "地理一致的世界模型"
     subtitle:
-      en: "Ongoing research"
-      zh: "在研方向"
+      en: "Vision Earth Model (VEM)"
+      zh: "Vision Earth Model（VEM）"
     summary:
       en: >-
-        Video world models learn to predict how a scene evolves, but they largely lack a
-        persistent notion of what they have already seen. My current work asks how such a
-        model should <strong>remember</strong>: how to retain scene state over long horizons,
-        stay consistent when the camera revisits a place, and keep memory affordable as the
-        rollout grows. This is the temporal counterpart to the spatial understanding I built
-        during my PhD.
+        As a camera flies over the Arc de Triomphe, do the avenues still meet the roundabout
+        where they should? In <strong>Vision Earth Model (VEM)</strong>, I use OpenStreetMap
+        to build a 3D <strong>Earth Proxy</strong> of a real place. A coding agent scripts
+        the action and camera path. The proxy guides video generation and provides a reference
+        for checking whether streets and buildings stay in place as the camera moves.
       zh: >-
-        视频世界模型能够预测场景如何演化，却普遍缺少对「已经看到过什么」的持久表征。
-        我目前的研究关注这类模型应当如何<strong>记忆</strong>：如何在长时序上保持场景状态、
-        如何在镜头重新回到同一位置时维持一致、以及如何在推演变长时控制记忆开销。
-        这与我博士期间构建的空间理解能力，构成时间维度上的呼应。
+        当镜头飞越巴黎凯旋门时，生成视频中的每条大道还能在正确的位置接入环岛吗？
+        在 <strong>Vision Earth Model（VEM）</strong> 中，我用 OpenStreetMap 数据构建真实地点的三维
+        <strong>地球代理（Earth Proxy）</strong>，再由编程智能体编写场景程序，安排物体运动和相机轨迹。
+        地球代理既引导视频生成，也为逐帧核对道路和建筑的位置提供空间参照。
 
-    chapters: []
-
-    working:
-      - anchor: "wip-vwm-memory"
-        short_name_en: "VWM memory"
-        short_name_zh: "世界模型记忆"
+    chapters:
+      - num: 7
+        anchor: "ch7-vem"
         theme:
-          en: "How should a video world model remember what it has already seen?"
-          zh: "视频世界模型应当如何记住它已经看到过的内容？"
-        title:
-          en: "Memory Mechanisms for Video World Models"
-          zh: "视频世界模型的记忆机制"
-        note:
-          en: >-
-            Ongoing research on <strong>memory in video world models</strong>: giving a
-            generative video model a persistent representation of scene state so that
-            long-horizon rollouts stay self-consistent, revisited viewpoints agree with what
-            was generated before, and the cost of remembering does not grow unchecked with
-            sequence length.
-          zh: >-
-            正在进行的<strong>视频世界模型记忆机制</strong>研究：为生成式视频模型引入对场景状态的
-            持久表征，使长时序推演保持自洽、镜头回到旧视角时与先前生成的内容一致，
-            并让记忆开销不随序列长度无约束增长。
-        status: "wip"
+          en: "Building a geographically consistent world model from an Earth Proxy"
+          zh: "从地球代理构建地理一致的世界模型"
+        contribution:
+          en: "A single scene program generates camera views and synchronized labels, making it possible to measure how closely generated video follows the mapped layout."
+          zh: "同一段场景程序生成相机视图和同步标注，用于检验生成视频在多大程度上保留了真实地理布局。"
+        paper:
+          short_name: "VEM"
+          title: "Vision Earth Model: A Code-Driven World Model Grounded in an Earth Proxy"
+          venue:
+            en: "Research manuscript"
+            zh: "研究手稿"
+          teaser: "/images/papers/vem.png"
+          abstract:
+            en: >-
+              VEM uses OSM2World to turn map data into a 3D scene. A coding agent places actors,
+              sets their paths and speeds, and directs the camera. The renderer records RGB views,
+              object tracks, depth and semantic maps. Only the RGB views, text and an optional site
+              photograph go into the generator. The remaining annotations let us check how well
+              the generated scene aligns with the proxy before reusing its labels.
+            zh: >-
+              VEM 用 OSM2World 将地图数据转换为三维场景。编程智能体在场景中放置运动对象，设定其路径和速度，并控制相机。
+              渲染器同步输出 RGB 视图、目标轨迹、深度图和语义图。生成模型只接收 RGB 视图、文本和可选的实景照片。
+              利用其余标注，我们可以检验生成画面与地球代理的对齐程度，判断哪些标注可以迁移到生成视频。
+          highlights:
+            - en: "Adding a site photo improved contour agreement in Cologne and Paris but reduced it in Sydney."
+              zh: "加入实景照片后，科隆和巴黎的轮廓一致性提高，悉尼则有所下降。"
+            - en: "In Paris, mean perceptual distance to an independent orthophoto fell from 0.363 to 0.259, yet contours matched the proxy less closely in the final second."
+              zh: "在巴黎，生成画面与独立正射影像的平均感知距离从 0.363 降至 0.259，但视频最后一秒的轮廓与地球代理的吻合度反而下降。"
+          links:
+            pdf: "https://likaiucas.github.io/vem-project/VEM-10870ad4ffc5.pdf"
+            project: "https://likaiucas.github.io/vem-project/"
+            code: "https://github.com/likaiucas/Vision-Earth-Model"
+    working: []
 
 # =============================================================================
 # Other publications (co-authored work outside the two research lines).
 #
 # Source: Google Scholar profile 32Zu9-8AAAAJ, ordered newest first.
 # Keep this list in sync with Scholar; "citation" is rendered verbatim.
-# Last synced: 2026-10-27 (19 entries, 176 citations, h-index 8).
+# Last synced: 2026-12-17 (21 entries, 210 citations, h-index 8).
 # =============================================================================
 others:
+  - title: "Unravel: Recovering an Interactive 3D Scene from a Single Image"
+    citation: "H. Shan, K. Luo, B. Zhou, M. Li, K. Li, X. Wang, Z. Li, Z. Yang, W. Chen, et al. arXiv preprint arXiv:2610.16146, 2026."
+    venue_short: "arXiv"
+    year: 2026
+    url: "https://arxiv.org/abs/2610.16146"
+
+  - title: "RS-OOD: A Vision-Language Augmented Framework for Out-of-Distribution Detection in Remote Sensing"
+    citation: "Y. Ji, J. Chen, J. Chen, A. Yue, C. Wang, Y. Meng, K. Li, Y. Zhu. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), 2026."
+    venue_short: "IEEE JSTARS"
+    year: 2026
+    url: "https://doi.org/10.1109/JSTARS.2026.3718145"
+
   # First-authored by Zigan Zhou, the CityU master's student I co-mentor.
   - title: "Remote-Sensing City Layout Extraction with MLLM"
     citation: "Z. Zhou, K. Li, Y. Deng. arXiv preprint arXiv:2608.16484, 2026."

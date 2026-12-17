@@ -52,8 +52,8 @@ experience:
       en: "Tencent"
       zh: "腾讯"
     notes:
-      - en: "Memory mechanisms for video world models — current focus."
-        zh: "视频世界模型（Video World Model）的记忆机制研究 —— 当前重心。"
+      - en: "Video world models."
+        zh: "视频世界模型研究。"
       - en: "Reinforcement learning for sparse-view-consistent 3D indoor scene reconstruction; Scenix."
         zh: "基于强化学习的稀疏视角一致性三维室内场景重建；Scenix。"
       - en: "Second collaboration with the team."
