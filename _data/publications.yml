@@ -197,8 +197,8 @@ parts:
           authors: "K. Li, X. Weng, Y. Deng, Y. Meng, C. Pang, G.-S. Xia, X. Zhao"
           me: "K. Li"
           venue:
-            en: "IEEE Transactions on Geoscience and Remote Sensing (major revision)"
-            zh: "IEEE Transactions on Geoscience and Remote Sensing（大修中）"
+            en: "IEEE Transactions on Geoscience and Remote Sensing"
+            zh: "IEEE Transactions on Geoscience and Remote Sensing"
           venue_short: "IEEE TGRS"
           year: 2026
           status: "revision"
@@ -254,11 +254,11 @@ parts:
           authors: "K. Li, Y. Deng, L. Deng, Z. Xi, C. Wang, J. Zhang, Y. Ji, Y. Meng, X. Zhao"
           me: "K. Li"
           venue:
-            en: "arXiv preprint arXiv:2607.25210"
-            zh: "arXiv 预印本 arXiv:2607.25210"
-          venue_short: "arXiv"
+            en: "ISPRS Journal of Photogrammetry and Remote Sensing"
+            zh: "ISPRS Journal of Photogrammetry and Remote Sensing"
+          venue_short: "ISPRS JPRS"
           year: 2026
-          status: "preprint"
+          status: "revision"
           teaser: "/images/papers/oblicity.png"
           abstract:
             en: >-
@@ -315,7 +315,7 @@ parts:
             zh: "arXiv 预印本 arXiv:2610.05899"
           venue_short: "arXiv"
           year: 2026
-          status: "preprint"
+          status: "review"
           teaser: "/images/papers/lodeot.png"
           abstract:
             en: >-

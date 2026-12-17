@@ -65,7 +65,7 @@ permalink: /minimal/
         {%- capture me_html -%}<strong>{{ p.me }}</strong>{%- endcapture -%}
         {{ p.authors | replace: p.me, me_html }}
       {%- else -%}{{ p.authors }}{%- endif -%}
-      &middot; {{ p.venue_short }}{% if p.venue_short and p.venue_short != "" and p.year %}, {% endif %}{{ p.year }}
+      &middot; {{ p.venue_short }}{% if p.venue_short and p.venue_short != "" and p.year %}, {% endif %}{{ p.year }}{% if p.status == 'revision' or p.status == 'review' %} {% include kspace/status-badge.html status=p.status %}{% endif %}
     </span>
   </p>
   {%- endfor -%}
