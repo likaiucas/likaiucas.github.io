@@ -59,8 +59,8 @@ experience:
         zh: "<strong>布局训练难样本识别</strong>：总结了一套数据清理方法，用于区分布局训练中的难样本与常规样本。"
       - en: "Video world models."
         zh: "视频世界模型研究。"
-      - en: "Scenix (first author, arXiv preprint) reconstructs editable 3D scenes from sparse views using executable scene programs."
-        zh: "Scenix（第一作者，arXiv 预印本）通过可执行场景程序，从稀疏视角重建可编辑的三维场景。"
+      - en: "<strong>Scenix (first author, arXiv preprint)</strong> — A few photos rarely capture an entire room. I proposed Scenix to harness an LLM’s imagination for scene-level completion. The model uses visible objects and their spatial relationships to infer plausible layouts for unseen areas, then generates an executable program for an editable 3D scene."
+        zh: "<strong>Scenix（第一作者，arXiv 预印本）</strong>：少量照片往往只拍到房间的一部分。我提出 Scenix，希望借助大语言模型的想象力，根据可见物体及其空间关系推断未拍到的区域可能如何布置，实现<strong>场景级补全</strong>，再通过可执行的场景程序构建可编辑的三维场景。"
       - en: "Second collaboration with the team."
         zh: "第二次加入该团队。"
 
