@@ -30,6 +30,10 @@
             <span class="k-tl__when">{{ it.when }}</span>
             <p class="k-tl__what">{%- include kspace/i18n.html en=it.what.en zh=it.what.zh -%}</p>
             <p class="k-tl__where">{%- include kspace/i18n.html en=it.where.en zh=it.where.zh -%}</p>
+            {%- if it.featured_note -%}
+            {%- assign highlight = it.notes.first -%}
+            <p class="k-tl__where">{%- include kspace/i18n.html en=highlight.en zh=highlight.zh -%}</p>
+            {%- endif -%}
           </li>
           {%- endfor -%}
         </ul>

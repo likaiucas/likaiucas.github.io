@@ -18,12 +18,12 @@ seeking:
   zh: "2026 求职中"
 
 role:
-  en: "Multimodal LLMs &middot; Video World Models &middot; 3D Spatial Understanding"
-  zh: "多模态大模型 &middot; 视频世界模型 &middot; 三维空间理解"
+  en: "Multimodal LLMs &middot; Video World Models &middot; Reinforcement Learning &middot; 3D Spatial Understanding"
+  zh: "多模态大模型 &middot; 视频世界模型 &middot; 强化学习 &middot; 三维空间理解"
 
 # One-sentence research positioning (HTML allowed)
 pitch:
-  en: "My research centres on <strong>large multimodal models</strong> and how they acquire spatial and temporal understanding. I am currently working on <strong>geographically consistent world models built from an Earth Proxy</strong>. I also developed a reward function and a data cleaning procedure for LayoutVLM. Earlier, during my PhD, I proposed the <strong>Offset Token</strong>, which brought off-nadir photogrammetry into the perceptual scope of vision foundation models."
+  en: "My research centres on <strong>large multimodal models</strong> and how they acquire spatial and temporal understanding. I am currently working on <strong>geographically consistent world models built from an Earth Proxy</strong>. For LayoutVLM, I designed a reinforcement learning reward function and developed a data cleaning procedure to identify hard training examples. Earlier, during my PhD, I proposed the <strong>Offset Token</strong>, which brought off-nadir photogrammetry into the perceptual scope of vision foundation models."
   zh: "我的研究以<strong>多模态大模型</strong>为核心，关注模型如何获得空间与时间层面的理解能力。目前正在研究<strong>如何从地球代理（Earth Proxy）构建地理一致的世界模型</strong>。此前，我为 LayoutVLM 设计了强化学习奖励函数，并总结了识别布局训练难样本的数据清理方法。博士期间，我提出了<strong>偏移量词元（Offset Token）</strong>的概念，将偏移摄影带入视觉大模型的理解视角。"
 
 avatar: "/images/mybib.jpg"
@@ -75,8 +75,8 @@ affiliation:
 
 # PDF résumés, built from the LaTeX sources (see files/README.md).
 # Leave a value empty to hide the corresponding download button.
-cv_pdf_en: "/files/cv-en.pdf"
-cv_pdf_zh: "/files/cv-zh.pdf"
+cv_pdf_en: "/files/cv-en.pdf?v=layoutvlm-rl"
+cv_pdf_zh: "/files/cv-zh.pdf?v=layoutvlm-rl"
 
 # ---- Hero metrics ----------------------------------------------------------
 # Leave `value` empty to hide a card.
