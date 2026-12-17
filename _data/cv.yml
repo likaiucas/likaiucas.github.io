@@ -54,8 +54,10 @@ experience:
     notes:
       - en: "Video world models."
         zh: "视频世界模型研究。"
-      - en: "Reinforcement learning for sparse-view-consistent 3D indoor scene reconstruction; Scenix."
-        zh: "基于强化学习的稀疏视角一致性三维室内场景重建；Scenix。"
+      - en: "Designed a LayoutVLM reward function combining 2D decomposition and 3D localization. Developed a data cleaning procedure to identify difficult examples for layout training."
+        zh: "为 LayoutVLM 设计了结合二维拆解与三维定位的奖励函数，并总结了一套数据清理方法，用于识别布局训练中的难样本。"
+      - en: "Scenix (first author, arXiv preprint) reconstructs editable 3D scenes from sparse views using executable scene programs."
+        zh: "Scenix（第一作者，arXiv 预印本）通过可执行场景程序，从稀疏视角重建可编辑的三维场景。"
       - en: "Second collaboration with the team."
         zh: "第二次加入该团队。"
 

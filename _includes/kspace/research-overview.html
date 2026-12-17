@@ -53,9 +53,9 @@
         </a>
         {%- endfor -%}
         {%- for item in part_3d.working -%}
-        <a class="k-pill k-pill--wip" href="{{ '/publications/' | relative_url }}#{{ item.anchor }}">
+        <a class="k-pill" href="{{ '/publications/' | relative_url }}#{{ item.anchor }}">
           <span class="k-pill__name">
-            <span class="k-badge k-badge--warn">{%- include kspace/i18n.html en=t.lbl_on_working.en zh=t.lbl_on_working.zh -%}</span>
+            {%- include kspace/status-badge.html status=item.status -%}
           </span>
           <span class="k-pill__note">{%- include kspace/i18n.html en=item.theme.en zh=item.theme.zh -%}</span>
         </a>

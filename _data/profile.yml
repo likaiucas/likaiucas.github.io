@@ -23,8 +23,8 @@ role:
 
 # One-sentence research positioning (HTML allowed)
 pitch:
-  en: "My research centres on <strong>large multimodal models</strong> and how they acquire spatial and temporal understanding. I am currently working on <strong>geographically consistent world models built from an Earth Proxy</strong>, alongside reinforcement learning for sparse-view 3D scene reconstruction. Earlier, during my PhD, I proposed the <strong>Offset Token</strong>, which brought off-nadir photogrammetry into the perceptual scope of vision foundation models."
-  zh: "我的研究以<strong>多模态大模型</strong>为核心，关注模型如何获得空间与时间层面的理解能力。目前正在研究<strong>如何从地球代理（Earth Proxy）构建地理一致的世界模型</strong>，并同时探索用强化学习实现稀疏视角三维场景重建。博士期间，我提出了<strong>偏移量词元（Offset Token）</strong>的概念，将偏移摄影带入视觉大模型的理解视角。"
+  en: "My research centres on <strong>large multimodal models</strong> and how they acquire spatial and temporal understanding. I am currently working on <strong>geographically consistent world models built from an Earth Proxy</strong>. I also developed a reward function and a data cleaning procedure for LayoutVLM. Earlier, during my PhD, I proposed the <strong>Offset Token</strong>, which brought off-nadir photogrammetry into the perceptual scope of vision foundation models."
+  zh: "我的研究以<strong>多模态大模型</strong>为核心，关注模型如何获得空间与时间层面的理解能力。目前正在研究<strong>如何从地球代理（Earth Proxy）构建地理一致的世界模型</strong>。此前，我为 LayoutVLM 设计了强化学习奖励函数，并总结了识别布局训练难样本的数据清理方法。博士期间，我提出了<strong>偏移量词元（Offset Token）</strong>的概念，将偏移摄影带入视觉大模型的理解视角。"
 
 avatar: "/images/mybib.jpg"
 

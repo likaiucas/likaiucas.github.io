@@ -1,5 +1,5 @@
 {%- comment -%}
-  A lightweight "in-progress" research card for work that has no paper yet.
+  A research project card without a separate paper.
   Reuses the .k-chapter shell so it sits naturally next to full chapters, but
   the panel only holds a short note instead of a full paper-card.
   Params: item, accent ("cyan" | "violet")
@@ -7,9 +7,9 @@
 {%- assign item = include.item -%}
 {%- assign t = site.data.i18n -%}
 
-<details class="k-chapter k-chapter--working{% if include.accent == 'violet' %} k-chapter--violet{% endif %}" id="{{ item.anchor }}">
+<details class="k-chapter{% if include.accent == 'violet' %} k-chapter--violet{% endif %}" id="{{ item.anchor }}">
   <summary class="k-chapter__summary">
-    <span class="k-chapter__no k-chapter__no--wip" aria-hidden="true">
+    <span class="k-chapter__no" aria-hidden="true">
       {%- include kspace/icon.html name="spark" -%}
     </span>
 

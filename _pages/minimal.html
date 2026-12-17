@@ -73,7 +73,7 @@ permalink: /minimal/
   <p class="plain__pub">
     <span class="plain__pub-index">&middot;</span>
     <span class="plain__pub-title">{%- include kspace/i18n.html en=item.title.en zh=item.title.zh -%}</span>
-    <span class="plain__pub-meta">{%- include kspace/i18n.html en=t.lbl_on_working.en zh=t.lbl_on_working.zh -%}</span>
+    <span class="plain__pub-meta">{%- include kspace/status-badge.html status=item.status -%}</span>
   </p>
   {%- endfor -%}
   {%- endfor -%}

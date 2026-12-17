@@ -111,7 +111,7 @@ redirect_from:
           <p class="k-cv__pub-title">
             <a href="{{ '/publications/' | relative_url }}#{{ item.anchor }}">{%- include kspace/i18n.html en=item.title.en zh=item.title.zh -%}</a>
           </p>
-          <p class="k-cv__pub-meta">{%- include kspace/i18n.html en=t.lbl_on_working.en zh=t.lbl_on_working.zh -%}</p>
+          <p class="k-cv__pub-meta">{%- include kspace/status-badge.html status=item.status -%}</p>
         </li>
         {%- endfor -%}
       {%- endfor -%}
