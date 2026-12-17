@@ -75,8 +75,8 @@ affiliation:
 
 # PDF résumés, built from the LaTeX sources (see files/README.md).
 # Leave a value empty to hide the corresponding download button.
-cv_pdf_en: "/files/cv-en.pdf?v=review-3-2"
-cv_pdf_zh: "/files/cv-zh.pdf?v=review-3-2"
+cv_pdf_en: "/files/cv-en.pdf?v=oblicity-minor"
+cv_pdf_zh: "/files/cv-zh.pdf?v=oblicity-minor"
 
 # ---- Hero metrics ----------------------------------------------------------
 # Leave `value` empty to hide a card.

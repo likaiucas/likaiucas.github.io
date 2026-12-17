@@ -91,7 +91,7 @@ redirect_from:
 
   <section class="k-cvsec" id="cv-publications">
     <h2 class="k-cvsec__title">{%- include kspace/i18n.html en=t.sec_publications.en zh=t.sec_publications.zh -%}</h2>
-    <p>{%- include kspace/i18n.html en="Three first-author manuscripts are under review. Two have received major revision decisions (DragOSM and ObliCity)." zh="3 篇第一作者论文在审，其中 2 篇已收到大修意见（DragOSM 和 ObliCity）。" -%}</p>
+    <p>{%- include kspace/i18n.html en="Three first-author manuscripts are under review. Reviewers requested minor revisions for ObliCity and major revisions for DragOSM." zh="3 篇第一作者论文在审，其中 ObliCity 已收到小修意见，DragOSM 已收到大修意见。" -%}</p>
     <ul class="k-cv__pubs">
       {%- for part in pubs.parts -%}
         {%- for ch in part.chapters -%}
@@ -101,7 +101,7 @@ redirect_from:
             <a href="{{ '/publications/' | relative_url }}#{{ ch.anchor }}">{{ p.title }}</a>
           </p>
           <p class="k-cv__pub-meta">
-            {{ p.authors }}{% if p.venue.en and p.venue.en != "" %} &middot; {{ p.venue.en }}{% endif %}{% if p.year %} &middot; {{ p.year }}{% endif %}{% if p.status == 'revision' or p.status == 'review' %} {% include kspace/status-badge.html status=p.status %}{% endif %}
+            {{ p.authors }}{% if p.venue.en and p.venue.en != "" %} &middot; {{ p.venue.en }}{% endif %}{% if p.year %} &middot; {{ p.year }}{% endif %}{% if p.status == 'minor_revision' or p.status == 'revision' or p.status == 'review' %} {% include kspace/status-badge.html status=p.status %}{% endif %}
           </p>
         </li>
         {%- endfor -%}

@@ -258,7 +258,7 @@ parts:
             zh: "ISPRS Journal of Photogrammetry and Remote Sensing"
           venue_short: "ISPRS JPRS"
           year: 2026
-          status: "revision"
+          status: "minor_revision"
           teaser: "/images/papers/oblicity.png"
           abstract:
             en: >-
